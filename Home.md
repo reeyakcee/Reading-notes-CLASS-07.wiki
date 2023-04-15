@@ -25,7 +25,6 @@ The encrypted data is transmitted between client and server. During negotiation 
 What is SFTP?
 SSH File Transfer Protocol is most secure file transfers protocol today .
 
-[What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 What is Windows Remote Desktop Connection?
 The Windows Remote Desktop Connection gives users to connect to a remote Windows PC or server over the internet or on a local network, which allows a full access to the tools and software installed on it. 
